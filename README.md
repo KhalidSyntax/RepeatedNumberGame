@@ -32,7 +32,7 @@ Your goal: count how many times a **target number** appears in a **5x5 grid** of
 
 | Round Start | Game Play | Final Results |
 |------------|-----------|---------------|
-| ![Round Start](Screenshots/round-start.png) | ![Game Play](Screenshots/game-play.png) | ![Final Results](Screenshots/results.png) |
+| ![Round Start](Screenshots_temp/round-start.png) | ![Game Play](Screenshots_temp/game-play.png) | ![Final Results](Screenshots_temp/results.png) |
 
 ---
 
